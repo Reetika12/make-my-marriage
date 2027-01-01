@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-ivory: #f8f7ef;
+  --color-forest: #244d3b;
+  --color-sage: #dce5d8;
+  --color-muted: #526158;
+  --font-sans: var(--font-inter), Arial, sans-serif;
+  --font-heading: var(--font-manrope), Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: var(--color-ivory);
+  color: var(--color-forest);
+  font-family: var(--font-sans);
+}
+
+::selection {
+  background: var(--color-sage);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-forest);
+  outline-offset: 4px;
+}
