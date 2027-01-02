@@ -2,12 +2,14 @@
 
 ## Project and source of truth
 
-Wedding management for Indian couples and families. The current implementation is
-an infrastructure scaffold. Business modules require explicit approval before
+Wedding management for Indian couples and families. The current implementation includes the
+infrastructure scaffold and public homepage UI. Business modules require explicit approval before
 implementation.
 
 Read the relevant documents before each module or contract change.
 
+- `docs/project-status.md` tracks delivered milestones, current progress and
+  remaining work. Read it at the start of feature work.
 - `docs/PRD.md` defines approved MVP scope and permissions.
 - `docs/systemdesignarchitecture.md` defines the current architecture. Its
   historical tutorial appendix contains superseded choices.
@@ -21,6 +23,20 @@ items include schema invitation roles versus Manager-only issuance in the API,
 and approval of exact upload policies, technical limits and provider setup.
 Preserve supplied documents. Do not modify approved API contracts or database
 designs without discussing the change.
+
+## Project progress tracking
+
+- Maintain `docs/project-status.md` whenever a major feature is built or materially
+  progresses. Update it in the same change as the feature, before reporting work
+  complete; no separate reminder from the user is required.
+- Record status, delivered scope, validation performed, remaining work or blockers,
+  and a commit reference when available. Keep its progress table and last-updated
+  date current, and preserve previous completed milestones.
+- Distinguish UI-only work, examples and placeholders from working business
+  functionality. Mark partial work as in progress and completion only after
+  relevant checks. Do not invent results or dates, or log every minor edit.
+- This status file records progress; it does not replace approved requirements,
+  architecture or API contracts, or authorize new scope.
 
 ## Architecture and repository
 

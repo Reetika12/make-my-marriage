@@ -2,7 +2,7 @@
 
 A wedding management application for Indian couples and their families.
 
-The current repository contains the initial application scaffold. Wedding
+The current repository contains the application scaffold and public homepage UI. Wedding
 management, authentication and external integrations remain future development.
 
 ## Stack and architecture
@@ -228,6 +228,7 @@ while runtime validation and business invariants still belong in the API.
 
 ## Project documentation
 
+- [Project status and feature progress](docs/project-status.md)
 - [Product requirements](docs/PRD.md)
 - [Current architecture and historical reference](docs/systemdesignarchitecture.md)
 - [MongoDB schema design](docs/Make_My_Marriage_MongoDB_Schema_Design_v1.0.md)
