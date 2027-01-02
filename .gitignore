@@ -15,3 +15,4 @@ next-env.d.ts
 credentials*.json
 service-account*.json
 .vercel/
+.mcp.json

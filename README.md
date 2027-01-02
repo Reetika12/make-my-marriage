@@ -9,7 +9,7 @@ management, authentication and external integrations remain future development.
 
 - Node.js 24.24.0 LTS and npm 11.21.3
 - npm workspaces with one root lockfile
-- Next.js 16, React 19, TypeScript 5.9 and Tailwind CSS 4
+- Next.js 16, React 19, TypeScript 5.9, Tailwind CSS 4 and Lucide icons
 - Express 5, Mongoose, Zod, Helmet and Pino
 - ESLint, Prettier, generated OpenAPI types, Node's test runner and Supertest
 
@@ -20,7 +20,8 @@ hosting is Vercel for web and Render for API, with Atlas and private GCS storage
 ```text
 apps/
   web/
-    src/app/              App Router layout, marketing placeholder and error UI
+    src/app/              App Router layout, public homepage and error UI
+    src/features/marketing/ Homepage sections, illustrative previews and interactions
     src/lib/              Server configuration and typed health API read
     next.config.ts        Same-origin /api/v1 forwarding
     .env.example
@@ -125,9 +126,20 @@ npm run dev:web
 npm run dev:api
 ```
 
-These commands run either application independently. The web placeholder can be
+These commands run either application independently. The homepage can be
 rendered while the backend is stopped. API reads through the proxy require the
 backend to be running.
+
+### Public homepage UI
+
+The responsive homepage follows the corrected desktop and mobile Stitch designs.
+It includes feature and guest-experience previews, navigation, FAQs and the final
+call to action. The wedding preview uses fictional example data.
+
+Start planning and Sign in open a short sign-in-coming-soon dialog. The Privacy
+Policy and Terms of Service controls show availability notices until legal content
+is provided. These notices support keyboard dismissal and return focus to their
+trigger. The mobile navigation and native FAQ disclosures work with a keyboard.
 
 ```sh
 curl http://localhost:4000/api/v1/health
@@ -225,8 +237,9 @@ while runtime validation and business invariants still belong in the API.
 
 ## Current status and next phase
 
-Implemented scope is the workspace/tooling foundation, minimal web placeholder,
-optional database connector, API health/error infrastructure and generated types.
+Implemented scope includes the workspace/tooling foundation, responsive public
+homepage UI, optional database connector, API health/error infrastructure and
+generated types.
 
 Authentication, wedding setup, organizers and all other business features remain
 unimplemented. Future work starts with approval of the first authentication and
